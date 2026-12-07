@@ -2,7 +2,7 @@
 
 I build and maintain web applications, browser games, publishing systems, and WordPress software.
 
-I take projects from the first plan to production: I write the plan, direct the build in Claude Code, test it, ship it, and keep it running.
+I take projects from the first plan to production, then keep them running.
 
 ## Featured Projects
 
