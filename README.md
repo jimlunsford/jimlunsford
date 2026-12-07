@@ -8,7 +8,7 @@ I take projects from the first plan to production: I write the plan, direct the 
 
 ### [Free Country](https://github.com/jimlunsford/freecountry)
 
-A free-to-play browser game for phones. Columbus, Indiana, has fallen to an invasion, and you stayed to fight to take it back. Built in plain PHP and MariaDB, with no framework, on my own Linux server.
+A free-to-play browser game for phones. Columbus, Indiana, has fallen to an invasion, and you stayed to fight to take it back. Each day you patrol, fight, and level up, working toward the bosses who hold the town.
 
 [How it's built](https://jimlunsford.com/free-country-the-game-im-building/)
 
