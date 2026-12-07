@@ -2,13 +2,13 @@
 
 I build and maintain web applications, browser games, publishing systems, and WordPress software.
 
-I take projects from initial concept through architecture, implementation, testing, production deployment, and ongoing maintenance.
+I take projects from the first plan to production: I write the plan, direct the build in Claude Code, test it, ship it, and keep it running.
 
 ## Featured Projects
 
 ### [Free Country](https://github.com/jimlunsford/freecountry)
 
-A free-to-play browser game for phones. Columbus, Indiana has fallen to an invasion, and you stay to fight to take it back. Built in plain PHP and MariaDB, with no framework, on my own Linux server.
+A free-to-play browser game for phones. Columbus, Indiana, has fallen to an invasion, and you stayed to fight to take it back. Built in plain PHP and MariaDB, with no framework, on my own Linux server.
 
 [How it's built](https://jimlunsford.com/free-country-the-game-im-building/)
 
@@ -18,17 +18,17 @@ An open-source microblogging and independent publishing platform built with PHP 
 
 [Project website](https://bonumark.org/)
 
-### [Only Empowerment](https://github.com/jimlunsford/only-empowerment)
-
-A free, privacy-focused interactive educational platform built around four original personal development frameworks. Developed with TypeScript, Preact, and Vite, with an emphasis on accessibility and user privacy.
-
-[Live website](https://onlyempowerment.com/)
-
 ### [Legend of the Green Dragon: Resurrection](https://github.com/jimlunsford/legend-of-the-green-dragon-resurrection)
 
 The preservation and modernization of a classic browser-based role-playing game. Updated for modern PHP and database environments, with substantial security improvements and a redesigned responsive interface.
 
 [Live website](https://legendofthegreendragon.com/)
+
+### [Only Empowerment](https://github.com/jimlunsford/only-empowerment)
+
+A free, privacy-focused interactive educational platform built around four original personal development frameworks. Developed with TypeScript, Preact, and Vite, with an emphasis on accessibility and user privacy.
+
+[Live website](https://onlyempowerment.com/)
 
 ### [Proof](https://github.com/jimlunsford/proof)
 
