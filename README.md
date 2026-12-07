@@ -10,8 +10,6 @@ I take projects from initial concept through architecture, implementation, testi
 
 A free-to-play browser game for phones. Columbus, Indiana has fallen to an invasion, and you stay to fight to take it back. Built in plain PHP and MariaDB, with no framework, on my own Linux server.
 
-Phases 1 to 4 (foundation, core loop, gear and growth, story) are done and tagged v0.1.0 to v0.4.0. Phase 5 (social) is in progress. The game runs on an invite-only dev site ahead of launch.
-
 [How it's built](https://jimlunsford.com/free-country-the-game-im-building/)
 
 ### [Bonumark Stream](https://github.com/jimlunsford/bonumarkstream)
