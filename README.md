@@ -47,9 +47,7 @@ A custom WordPress theme developed specifically for independent authorship, long
 
 ## Development Approach
 
-I work the way a product lead does. I write the design document and the build plan, direct the implementation in Claude Code, test what comes back against the requirements, and decide what ships.
-
-On Free Country, each step is one prompt and one pull request. I review it, it deploys to a dev server, and I play through it before the next step starts. The [prompts](https://github.com/jimlunsford/freecountry/tree/main/docs/prompts) and the [build rules](https://github.com/jimlunsford/freecountry/blob/main/CLAUDE.md) are public in the repo.
+I work the way a product lead does. I write the requirements and the build plan, direct the implementation in Claude Code, test what comes back against those requirements, and decide what ships.
 
 I deploy the work myself, document it in public Builder Receipts on jimlunsford.com, and keep it running on servers I manage.
 
