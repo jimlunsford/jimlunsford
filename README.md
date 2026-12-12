@@ -1,6 +1,6 @@
 # Jim Lunsford
 
-I build and maintain web applications, browser games, publishing systems, and WordPress software.
+I build and maintain web applications, browser games, and publishing software, using AI workflows I built for coding and publishing.
 
 I take projects from the first plan to production, then keep them running.
 
@@ -9,6 +9,8 @@ I take projects from the first plan to production, then keep them running.
 ### [Free Country](https://github.com/jimlunsford/freecountry)
 
 A free-to-play browser game for phones. Columbus, Indiana, has fallen to an invasion, and you stayed to fight to take it back. Each day you patrol, fight, and level up, working toward the bosses who hold the town.
+
+In development. Launching at [freecountrygame.com](https://freecountrygame.com/).
 
 [How it's built](https://jimlunsford.com/free-country-the-game-im-building/)
 
